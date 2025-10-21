@@ -1,0 +1,52 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Diploma/verilog/fir
+vfir
+Z1 !s110 1760989826
+!i10b 1
+!s100 cR1O9VlAP@@gM42NO@]H70
+Ik^Ao?RShhGTgXUezW^k3;1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1760989515
+8D:/Diploma/verilog/fir/fir.v
+FD:/Diploma/verilog/fir/fir.v
+L0 1
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1760989826.000000
+!s107 D:/Diploma/verilog/fir/fir.v|
+!s90 -reportprogress|300|-work|work|D:/Diploma/verilog/fir/fir.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+vfir_tb
+R1
+!i10b 1
+!s100 MUz2HhMoK`S?[Zh@4me4I1
+IcZ[9cCORaPIcYL`zFYfHm3
+R2
+R0
+w1760989792
+8D:/Diploma/verilog/fir/fir_tb.v
+FD:/Diploma/verilog/fir/fir_tb.v
+L0 3
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/Diploma/verilog/fir/fir_tb.v|
+!s90 -reportprogress|300|-work|work|D:/Diploma/verilog/fir/fir_tb.v|
+!i113 1
+R5
+R6

@@ -1,0 +1,94 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/Diploma/verilog/fft
+vbutterfly_r2
+Z1 !s110 1761068780
+!i10b 1
+!s100 A>EZE8ohR_`diZ4K<b70P0
+IPVPG@2CghEk^klU7jf:M@0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z3 w1761068680
+8D:/Diploma/verilog/fft/butterfly_r2.v
+FD:/Diploma/verilog/fft/butterfly_r2.v
+L0 4
+Z4 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z5 !s108 1761068780.000000
+!s107 D:/Diploma/verilog/fft/butterfly_r2.v|
+!s90 -reportprogress|300|-work|work|D:/Diploma/verilog/fft/butterfly_r2.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+vfft_r2
+R1
+!i10b 1
+!s100 ae9WoTmDhn8Gii889b6mX1
+IOS]S<Y@POG19GPclL:OB;1
+R2
+R0
+w1761068679
+8D:/Diploma/verilog/fft/fft_r2.v
+FD:/Diploma/verilog/fft/fft_r2.v
+L0 3
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/Diploma/verilog/fft/fft_r2.v|
+!s90 -reportprogress|300|-work|work|D:/Diploma/verilog/fft/fft_r2.v|
+!i113 1
+R6
+R7
+vfft_stage
+R1
+!i10b 1
+!s100 Of@ilIQ_n[gK^Q[ILATz?2
+I8KWW3OZMfndJnBX?Mh?<03
+R2
+R0
+R3
+8D:/Diploma/verilog/fft/fft_stage.v
+FD:/Diploma/verilog/fft/fft_stage.v
+L0 3
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/Diploma/verilog/fft/fft_stage.v|
+!s90 -reportprogress|300|-work|work|D:/Diploma/verilog/fft/fft_stage.v|
+!i113 1
+R6
+R7
+vfft_tb
+R1
+!i10b 1
+!s100 gR7NhBbi^Reg_k]`4kL6j2
+I_nA@[LR2@IHR5G`BB[HR81
+R2
+R0
+R3
+8D:/Diploma/verilog/fft/fft_tb.v
+FD:/Diploma/verilog/fft/fft_tb.v
+L0 3
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/Diploma/verilog/fft/fft_tb.v|
+!s90 -reportprogress|300|-work|work|D:/Diploma/verilog/fft/fft_tb.v|
+!i113 1
+R6
+R7
