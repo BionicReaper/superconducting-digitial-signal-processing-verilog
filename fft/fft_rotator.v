@@ -45,10 +45,13 @@ module fft_rotator #(
     assign sin_angle = sin_lut[lut_index];
 
     // Rotate the input data (multiplication results may be wider than data_width)
-    wire signed [2*data_width-1:0] mult_re = in_data_re * cos_angle - in_data_im * sin_angle;
-    wire signed [2*data_width-1:0] mult_im = in_data_re * sin_angle + in_data_im * cos_angle;
+    wire signed [2*data_width-1:0] mult_re;
+    wire signed [2*data_width-1:0] mult_im;
 
-    assign out_data_re = mult_re[2*data_width-1 -: data_width] >> fixed_point_fractional_bits;
-    assign out_data_im = mult_im[2*data_width-1 -: data_width] >> fixed_point_fractional_bits;
+    assign mult_re = in_data_re * cos_angle - in_data_im * sin_angle;
+    assign mult_im = in_data_re * sin_angle + in_data_im * cos_angle;
+
+    assign out_data_re = mult_re[2*data_width-1 -: data_width];
+    assign out_data_im = mult_im[2*data_width-1 -: data_width];
 
 endmodule
