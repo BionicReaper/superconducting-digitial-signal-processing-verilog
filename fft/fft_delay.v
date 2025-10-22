@@ -1,6 +1,6 @@
 module fft_delay #(
     parameter delay_cycles = 4,
-    parameter data_width = 16
+    parameter data_width = 32
 )(
     input clk,
     input rst,

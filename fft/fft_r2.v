@@ -1,5 +1,5 @@
 module fft_r2 #(
-    parameter data_width = 16         // Bit width of real/imaginary parts
+    parameter data_width = 32         // Bit width of real/imaginary parts
 )(
     input clk,
     input rst,
